@@ -1,0 +1,26 @@
+[gd_scene load_steps=6 format=3 uid="uid://dfxb182kemhpe"]
+
+[ext_resource type="Script" uid="uid://c16q2fq2dw3fs" path="res://scripts/walls.gd" id="1_m5rng"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ew86l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wyv6y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_adm74"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cei4k"]
+
+[node name="walls" type="StaticBody2D"]
+script = ExtResource("1_m5rng")
+
+[node name="top" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ew86l")
+
+[node name="bottom" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_wyv6y")
+
+[node name="left" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_adm74")
+
+[node name="right" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_cei4k")
